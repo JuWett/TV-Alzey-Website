@@ -22,7 +22,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           port: 21
-          local-dir: ./
+          local-dir: ./TV_Alzey_Laufteam_FINAL_4_neue Zeiten/
           server-dir: ./
           dry-run: true
           log-level: verbose
